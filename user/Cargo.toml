@@ -1,0 +1,20 @@
+[package]
+name = "nexus-user"
+version = "0.1.0"
+edition = "2021"
+
+[[bin]]
+name = "nexus-user"
+path = "src/main.rs"
+test = false
+bench = false
+
+[lib]
+test = false
+doctest = false
+
+[[bin]]
+name = "pingpong"
+path = "src/pingpong.rs"
+test = false
+bench = false
